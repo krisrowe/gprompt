@@ -98,7 +98,7 @@ On machines where `pip` cannot reach `pypi.org`:
 **1. Build a wheels folder** (on a machine with internet access):
 
 ```bash
-git clone https://github.com/youruser/gprompt.git
+git clone https://github.com/krisrowe/gprompt.git
 cd gprompt
 pip download . -d ./wheels
 ```
