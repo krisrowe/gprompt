@@ -1,0 +1,19 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "gprompt"
+version = "0.1.0"
+description = "Send prompts to the Gemini API with local file context"
+requires-python = ">=3.10"
+license = "MIT"
+dependencies = [
+    "google-genai",
+]
+
+[project.scripts]
+gprompt = "gprompt.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/gprompt"]
